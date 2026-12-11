@@ -2,7 +2,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Serverless-Data-Processing-Spark?style=social)](https://github.com/ishandutta2007/Awesome-Serverless-Data-Processing-Spark/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Serverless-Data-Processing-Spark?style=social)](https://github.com/ishandutta2007/Awesome-Serverless-Data-Processing-Spark/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Serverless-Data-Processing-Spark?style=social)](https://github.com/ishandutta2007/Awesome-Serverless-Data-Processing-Spark/network/members)
 [![License](https://img.shields.io/github/license/ishandutta2007/Awesome-Serverless-Data-Processing-Spark?style=flat-square)](LICENSE)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square)](https://github.com/ishandutta2007/Awesome-Serverless-Data-Processing-Spark/commits/main)
@@ -39,7 +39,7 @@ The **Serverless Data Processing & Lakehouse Compute** market is estimated at **
 
 ## 🔧 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Apache Spark](https://github.com/apache/spark)** | [![Stars](https://img.shields.io/github/stars/apache/spark?style=social)](https://github.com/apache/spark/stargazers) | Industry-standard unified analytics engine for large-scale distributed data processing, SQL, Structured Streaming, and MLlib across Kubernetes, YARN, and standalone modes. |
 | **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** | [![Stars](https://img.shields.io/github/stars/ray-project/ray?style=social)](https://github.com/ray-project/ray/stargazers) | Unified open-source distributed compute framework powering serverless Python data processing (Ray Data), distributed ML training, and AI inference workloads. |
